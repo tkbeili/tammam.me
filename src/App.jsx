@@ -278,10 +278,6 @@ function App() {
                     <p className="text-gray-700 text-xs">Queue triage, summarization, assisted replies to accelerate human-in-the-loop ops</p>
                   </div>
                 </div>
-                <div className="mt-4 bg-orange-100 p-3 rounded-lg">
-                  <p className="text-orange-800 text-xs font-semibold">Shipping practices:</p>
-                  <p className="text-orange-700 text-xs">Telemetry, offline fallbacks, prompt versioning, and eval sets tied to business outcomes</p>
-                </div>
               </div>
             </div>
           </div>
