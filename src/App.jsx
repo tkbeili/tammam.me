@@ -13,7 +13,7 @@ function App() {
               <img 
                 src={profilePhoto} 
                 alt="Tammam Kbeili" 
-                className="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover"
+                className="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover mt-4"
               />
               <div className="absolute -bottom-2 -right-2 bg-green-500 w-8 h-8 rounded-full border-4 border-white"></div>
             </div>
@@ -53,7 +53,7 @@ function App() {
               <div className="bg-blue-100 p-3 rounded-lg">
                 <p className="text-blue-800 text-xs font-semibold mb-2">Highlights:</p>
                 <p className="text-blue-700 text-xs">
-                  AI apps (copilots, RAG, automation, structured data extraction) • Stack: Elixir/Phoenix, Postgres, JS/TS, Python • Cloud/DevOps: Docker, CI/CD, AWS/GCP/Azure
+                  AI apps (copilots, RAG, automation, structured data extraction) • Stack: Elixir/Phoenix, Postgres, JS/TS, Python • Cloud/DevOps: Docker, CI/CD, AWS
                 </p>
               </div>
             </div>
@@ -88,7 +88,7 @@ function App() {
                 <div>
                   <h3 className="font-semibold text-gray-700 mb-2">Data & Infrastructure</h3>
                   <div className="flex flex-wrap gap-2">
-                    {['Postgres', 'Redis', 'Docker', 'CI/CD', 'AWS/GCP/Azure'].map((skill) => (
+                    {['Postgres', 'Redis', 'Docker', 'CI/CD', 'AWS/GCP'].map((skill) => (
                       <span key={skill} className="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-xs font-medium">
                         {skill}
                       </span>
@@ -175,8 +175,9 @@ function App() {
                     <p className="text-blue-600 font-semibold">CodeCast</p>
                     <p className="text-gray-500 text-sm">Vancouver, BC</p>
                   </div>
-                  <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">
-                    2018 – Present
+                  <span className="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-medium flex items-center gap-1">
+                    <Award className="w-3 h-3" />
+                    2018 – 2023
                   </span>
                 </div>
                 <ul className="text-gray-700 text-sm space-y-2">
